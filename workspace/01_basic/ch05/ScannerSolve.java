@@ -19,12 +19,12 @@ public class ScannerSolve {
         String name = scanner.nextLine();
 
         System.out.print("국어 점수 입력: ");
-        int kor_score = scanner.nextInt();
+        int korScore = scanner.nextInt();
 
         System.out.print("영어 점수 입력: ");
-        int eng_score = scanner.nextInt();
+        int engScore = scanner.nextInt();
 
-        int total = kor_score + eng_score;
+        int total = korScore + engScore;
         double avg = total / 2.0;
 
         System.out.printf("입력 결과 - 이름: %s, 총점: %d, 평균: %.1f", name, total, avg);
